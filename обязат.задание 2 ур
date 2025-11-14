@@ -1,0 +1,93 @@
+<h1> Обо мне</h1>
+<img src="programmist.jpg">
+    <h2> Здравствуйте!Меня зовут Виктория я начинающий веб-разработчик.Недавно начала изучать HTML и уже создаю свои первые сайты</h2>
+
+    
+     <table>Моё образование:
+        <tr>
+            <td>Год</td>
+            <td>Учебное заведение</td>
+            <td>Специальность</td>
+        </tr>
+
+        <tr>
+        <td>2011-2016</td>
+        <td>Тверской педагогитческий колледж</td>
+        <td>Учитель музыки</td>
+
+        </tr>
+
+         <tr>
+        <td>2025</td>
+        <td>Курсы веб-разработки</td>
+        <td>Frontend- разработчик</td>
+         </tr>
+
+     </table>
+
+     <h3>Мои навыки:</h3>
+        <ul>
+        <li>HTML5</li>
+        <li>Основы CSS</li>
+      <li>Создание форм</li>
+         <li>Работа с хостингом</li>
+        </ul>
+
+
+       <h3>Уровень владения:</h3> 
+       <ol>
+        <li>HTML- продвинутый</li>
+        <li>CSS - начальный</li>
+      <li>JavaScript- планирую изучать</li>
+        
+        </ol>
+<h1>Мои проекты</h1>
+<h2>Сайт-визитка</h2>
+<h3>Мой первый сайт, созданный на курсах</h3>
+<a href="index.html">Посмотреть проект</a>
+
+<h1>Сайт пиццерии</h1>
+<h2>Учебный проект с формой заказа</h2>
+<a href="index.html">Перейти к заказу</a>
+
+
+
+ <h1>Форма обратной связи:</h1> 
+  <form action="#" method="POST">
+    <label for="user_name">Введите Ваше имя:</label><br>
+    <input type="text" name="name" id="user_name" placeholder="Введите Вашу имя"><br>
+    
+    
+    <input type="text" name="mail" id="user_mail" placeholder="Введите Вашу почту"><br>
+
+
+    <label for="user job">Тема сообщения:</label><br>
+    <select name="job" id="user_job">
+    <option value="zvl">Предложение о работе</option>
+    <option value="ivv">Знакомство с вакансиями</option>
+    <option value="klg">запросить звонок </option>
+  </select><br>
+
+
+<input type="button" value="Простая кнопка"><br>
+<input type="submit" value="Отправка данных"><br>
+
+
+  </form>
+
+  <input type="checkbox" name="subscribe"  value="yes">Хочу получать новые новости о проектах<br>
+ <label for="urgency">Срочность:</label><br>
+ <input type="radio" name="urgency"  value="urgently">Срочно<br>
+<input type="radio" name="urgency"  value="not urgent"> Не срочно<br>
+
+
+<input type="button" value="Отправить сообщение"><br>
+<input type="submit" value="Очистить форму"><br>
+
+<label for="user_name">Сообщение:</label><br>
+<textarea name="message" rows="5" cols="60" placeholder="Напишите Ваше сообщение"></textarea><br>
+  </form>
+
+
+</body>
+</html>
